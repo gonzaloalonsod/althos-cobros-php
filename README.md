@@ -14,6 +14,17 @@ Sin dependencias de framework: **PHP 8.2+**, **ext-curl**, **ext-hash**.
 composer require althosalud/cobros
 ```
 
+## Scripts de calidad
+
+Atajos en `scripts/` que delegan a los scripts de Composer (`cs`, `stan`, `test`, `check`):
+
+```bash
+./scripts/sh-test.sh
+./scripts/sh-phpstan.sh
+./scripts/sh-php-cs-fixer.sh
+./scripts/sh-ci-checks.sh   # composer validate + composer check
+```
+
 ## Uso
 
 ```php
